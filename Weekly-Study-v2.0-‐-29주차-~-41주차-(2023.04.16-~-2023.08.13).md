@@ -1,4 +1,4 @@
-###### v2.0: 노말, 비기너 난이도 분리
+###### v2.0: 노말([허윤아](https://github.com/yoona1110), [조정미](https://github.com/jung0115)), 비기너([한병재](https://github.com/Hanbyungjae), [김민석](https://github.com/mins8578)) 난이도 분리
   
 - [x] **29주차** | 2023.04.16.일  
 🍗 백준: 트리의 부모 찾기(11725), 숨바꼭질(6118) / 프로그래머스: [1차]비밀지도(Lv.1)  
