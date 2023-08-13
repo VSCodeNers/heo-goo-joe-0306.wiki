@@ -1,3 +1,0 @@
-#### [v1.0 ‐ 1주차 ~ 28주차 (2022.03.20 ~ 2023.03.26)](https://github.com/VSCodeNers/heo-goo-joe-0306/wiki/Weekly-Study-v1.0-%E2%80%90-1%EC%A3%BC%EC%B0%A8-~-28%EC%A3%BC%EC%B0%A8-(2022.03.20-~-2023.03.26))  
-
-#### [v2.0 - 29주차 ~ 41주차 (2023.04.16 ~ 2023.08.13)](https://github.com/VSCodeNers/heo-goo-joe-0306/wiki/Weekly-Study-v2.0-%E2%80%90-29%EC%A3%BC%EC%B0%A8-~-41%EC%A3%BC%EC%B0%A8-(2023.04.16-~-2023.08.13))  
